@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+nav,article,footer,section {
+    border: solid 1px black;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 5em;
+    margin-bottom: 2px;
+    background-color: rosybrown;
+    }
+    nav{
+    width: 99vw;
+    height: 2vh;
+    background-color: rgb(75, 47, 47);
+    margin-bottom: 2px;
+    }
+
+    article {
+    width: 70vw;
+    height: 50vh;  
+    background-color: rgb(36, 45, 63);
+    margin-right: 2px;
+    text-align: center;
+    }
+    .section1 {
+        float: right;
+        margin-top: 1.5px;
+        margin-right: 1.5px;
+        width: 30vw;
+        height: 17vh;
+        background-color: rgb(36, 45, 63);
+        margin-right: 2px;
+    }
+    .section2 {
+        width: 69vw;
+        height: 17vh;
+        background-color: rgb(139, 33, 74);
+        margin-top: 1px;
+        margin-left: 1px;
+    }
+    aside {
+        
+       
+    }
+
+    footer {
+        margin-top: 4px;
+        width: 100vw;
+        height: 17vh;
+        background-color: salmon;
+    }
+
+
+@media screen and (max-width: 500px) {
+  
+  nav,article,footer,section {
+    display: block;
+    width: 199.95vw;
+    height: 20vh;
+  }
+    
+}
